@@ -15,6 +15,9 @@ IELTS uchun mashq va full mock platformasi. Next.js + Postgres (Neon).
 ## Dizayn
 Fon animatsiyasi NeuroVortexEdu'dagi Particles komponenti (React Bits, MIT + Commons Clause), sozlamasi `components/WebBackground.tsx` da.
 
+## Google bilan kirish
+Google Cloud Console'da "Web application" turidagi OAuth client oching, "Authorized JavaScript origins" ga sayt manzilini qo'shing va Client ID ni Vercel'da `GOOGLE_CLIENT_ID` qilib kiriting. Client secret kerak emas. Qiymat bo'lmasa, tugma ko'rinmaydi.
+
 ## AI baho
 `ANTHROPIC_API_KEY` kiritilsa yoqiladi (pullik). `AI_USER_DAILY` va `AI_TOTAL_DAILY` kunlik chegarani belgilaydi. Kalit bo'lmasa, Writing va Speaking `/admin` da qo'lda baholanadi. Speaking uchun AI Chrome'dagi nutqdan-matnga funksiyasiga tayanadi, talaffuzni baholamaydi.
 

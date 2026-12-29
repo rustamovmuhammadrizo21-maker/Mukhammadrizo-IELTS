@@ -1,6 +1,6 @@
 "use server";
 import {redirect} from "next/navigation"; import {revalidatePath} from "next/cache"; import {randomBytes} from "node:crypto";
-import {allow,clientIp,createSession,destroySession,requireAdmin,requireUser} from "@/lib/auth"; import {one,q} from "@/lib/db"; import {hashPassword,verifyPassword} from "@/lib/password.mjs"; import {startAttempt} from "@/lib/attempts"; import {roundBand} from "@/lib/score"; import {validateItem} from "@/lib/validate";
+import {allow,clientIp,createSession,destroySession,requireAdmin,requireUser} from "@/lib/auth"; import {one,q} from "@/lib/db"; import {hashPassword,verifyPassword} from "@/lib/password.mjs"; import {startAttempt} from "@/lib/attempts"; import {verifyGoogle} from "@/lib/google"; import {roundBand} from "@/lib/score"; import {validateItem} from "@/lib/validate";
 export type FormState={error?:string;ok?:string;username?:string;name?:string}|null;
 const s=(f:FormData,k:string)=>String(f.get(k)??"").trim();
 export async function register(_:FormState,f:FormData):Promise<FormState>{
@@ -16,8 +16,18 @@ export async function register(_:FormState,f:FormData):Promise<FormState>{
 export async function login(_:FormState,f:FormData):Promise<FormState>{
  const username=s(f,"username").toLowerCase(),pass=String(f.get("password")??"").slice(0,200);
  if(!await allow(`login:${await clientIp()}:${username.slice(0,30)}`,12,15))return {username,error:"Juda ko‘p urinish bo‘ldi. 15 daqiqadan keyin qayta urinib ko‘ring."};
- const u=await one<{id:number;pass:string}>("select id,pass from users where username=$1",[username]);
- if(!u||!await verifyPassword(pass,u.pass))return {username,error:"Login yoki parol mos kelmadi."};
+ const u=await one<{id:number;pass:string|null}>("select id,pass from users where username=$1",[username]);
+ if(!u?.pass||!await verifyPassword(pass,u.pass))return {username,error:"Login yoki parol mos kelmadi."};
+ await createSession(u.id);redirect("/dashboard")}
+export async function googleLogin(credential:string):Promise<{error:string}|null>{
+ const cid=process.env.GOOGLE_CLIENT_ID;if(!cid||typeof credential!=="string"||credential.length>5000)return {error:"Google bilan kirish hozir yoqilmagan."};
+ if(!await allow("google:"+await clientIp(),40,15))return {error:"Juda ko‘p urinish bo‘ldi. 15 daqiqadan keyin qayta urinib ko‘ring."};
+ const g=await verifyGoogle(credential,cid);if(!g)return {error:"Google hisobingiz tasdiqlanmadi. Qayta urinib ko‘ring."};
+ let u=await one<{id:number}>("update users set email=$2 where google_sub=$1 returning id",[g.sub,g.email]);
+ const base=(g.email.split("@")[0].replace(/[^a-z0-9_]/g,"_").slice(0,14)||"user").padEnd(3,"_");
+ for(let i=0;!u&&i<5;i++){const username=i?`${base}_${randomBytes(2).toString("hex")}`:base;
+  u=await one<{id:number}>("insert into users(username,name,google_sub,email) values($1,$2,$3,$4) on conflict do nothing returning id",[username,g.name,g.sub,g.email])??await one<{id:number}>("select id from users where google_sub=$1",[g.sub])}
+ if(!u)return {error:"Hisob ochilmadi. Qayta urinib ko‘ring."};
  await createSession(u.id);redirect("/dashboard")}
 export async function logout(){await destroySession();redirect("/")}
 export async function start(f:FormData){const u=await requireUser();const id=await startAttempt(u.id,s(f,"kind"),s(f,"ref"),f.get("timed")==="1");redirect(id?`/test/${id}`:"/dashboard")}

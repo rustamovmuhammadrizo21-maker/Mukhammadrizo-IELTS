@@ -1,4 +1,7 @@
 create table if not exists users(id serial primary key, username text unique not null, name text not null, pass text not null, role text not null default 'student' check(role in('student','admin')), target numeric(2,1) not null default 6.5, created_at timestamptz not null default now());
+alter table users add column if not exists google_sub text unique;
+alter table users add column if not exists email text;
+alter table users alter column pass drop not null;
 create table if not exists sessions(token_hash text primary key, user_id int not null references users on delete cascade, expires_at timestamptz not null);
 create table if not exists hits(key text not null, at timestamptz not null default now());
 create index if not exists hits_key on hits(key,at);
