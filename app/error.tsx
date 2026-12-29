@@ -1,0 +1,1 @@
+"use client"; export default function E({reset}:{reset:()=>void}){return <main className="intro"><div className="intro-in"><h1>Sahifa ochilmadi</h1><p>Serverda xato bo‘ldi. Saqlangan javoblaringiz joyida.</p><button className="btn" onClick={reset}>Qayta urinish</button></div></main>}

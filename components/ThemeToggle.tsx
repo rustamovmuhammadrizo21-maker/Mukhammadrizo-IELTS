@@ -1,0 +1,5 @@
+"use client";
+import {useSyncExternalStore} from "react";
+const sub=(f:()=>void)=>{const o=new MutationObserver(f);o.observe(document.documentElement,{attributes:true,attributeFilter:["data-mode"]});return()=>o.disconnect()};
+export const useMode=()=>useSyncExternalStore(sub,()=>document.documentElement.dataset.mode==="light"?"light":"dark",()=>"dark");
+export function ThemeToggle(){const m=useMode();return <button type="button" className="mode" aria-label={m==="dark"?"Yorug‘ rejim":"Tungi rejim"} title={m==="dark"?"Yorug‘ rejim":"Tungi rejim"} onClick={()=>{const n=m==="dark"?"light":"dark";document.documentElement.dataset.mode=n;try{localStorage.setItem("mielts-mode",n)}catch{}}}><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden>{m==="dark"?<><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.900 4.900l1.400 1.400M17.700 17.700l1.400 1.400M2 12h2M20 12h2M4.900 19.100l1.400-1.400M17.700 6.300l1.400-1.400"/></>:<path d="M20.500 14.500A8.500 8.500 0 1 1 9.500 3.500a7 7 0 0 0 11 11z"/>}</svg></button>}

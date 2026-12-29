@@ -1,0 +1,12 @@
+create table if not exists users(id serial primary key, username text unique not null, name text not null, pass text not null, role text not null default 'student' check(role in('student','admin')), target numeric(2,1) not null default 6.5, created_at timestamptz not null default now());
+create table if not exists sessions(token_hash text primary key, user_id int not null references users on delete cascade, expires_at timestamptz not null);
+create table if not exists hits(key text not null, at timestamptz not null default now());
+create index if not exists hits_key on hits(key,at);
+create table if not exists items(id text primary key, skill text not null check(skill in('listening','reading','writing','speaking')), pool text not null check(pool in('practice','mock')), data jsonb not null, published boolean not null default true, created_at timestamptz not null default now());
+create table if not exists mocks(id text primary key, data jsonb not null, published boolean not null default true, created_at timestamptz not null default now());
+create table if not exists attempts(id uuid primary key default gen_random_uuid(), user_id int not null references users on delete cascade, kind text not null check(kind in('practice','mock')), ref text not null, title text not null, sections jsonb not null, section int not null default 0, section_started timestamptz, answers jsonb not null default '{}', result jsonb, created_at timestamptz not null default now(), finished_at timestamptz);
+create index if not exists attempts_user on attempts(user_id,created_at desc);
+create table if not exists recordings(attempt_id uuid not null references attempts on delete cascade, item_id text not null, q int not null, mime text not null, data bytea not null, transcript text not null default '', primary key(attempt_id,item_id,q));
+create table if not exists evals(id serial primary key, attempt_id uuid not null references attempts on delete cascade, user_id int not null references users on delete cascade, item_id text not null, skill text not null, status text not null default 'pending' check(status in('pending','running','done','empty')), source text, scores jsonb, feedback jsonb, band numeric(2,1), started_at timestamptz, created_at timestamptz not null default now(), unique(attempt_id,item_id));
+create index if not exists evals_user on evals(user_id);
+create index if not exists evals_status on evals(status,created_at);

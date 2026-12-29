@@ -1,0 +1,1 @@
+import Link from "next/link"; export default function N(){return <main className="intro"><div className="intro-in"><h1>Sahifa topilmadi</h1><p>Havola eskirgan yoki noto‘g‘ri yozilgan.</p><Link className="btn" href="/">Bosh sahifaga</Link></div></main>}

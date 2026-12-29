@@ -1,0 +1,24 @@
+# Mukhammadrizo's IELTS
+
+IELTS uchun mashq va full mock platformasi. Next.js + Postgres (Neon).
+
+## O'z kompyuteringizda ishga tushirish
+1. `npm install`
+2. `.env.example` nusxasini `.env.local` deb saqlang, `DATABASE_URL`, `ADMIN_USERNAME` va `ADMIN_PASSWORD` (kamida 10 belgi) ni to'ldiring.
+3. `npm run db:setup`, keyin `npm run dev`. Sayt: http://localhost:3000
+
+## Joylash
+- Sayt Vercel'da, baza Neon'da (`mukhammadrizos-ielts`). `main` ga push qilinsa, Vercel yangi versiyani o'zi joylaydi.
+- Baza har bir build paytida `scripts/setup.mjs` orqali tayyorlanadi, mavjud ma'lumot o'chmaydi.
+- `DATABASE_URL` faqat Vercel sozlamalarida turadi. Uni repoga yozmang.
+
+## Dizayn
+Fon animatsiyasi NeuroVortexEdu'dagi Particles komponenti (React Bits, MIT + Commons Clause), sozlamasi `components/WebBackground.tsx` da.
+
+## AI baho
+`ANTHROPIC_API_KEY` kiritilsa yoqiladi (pullik). `AI_USER_DAILY` va `AI_TOTAL_DAILY` kunlik chegarani belgilaydi. Kalit bo'lmasa, Writing va Speaking `/admin` da qo'lda baholanadi. Speaking uchun AI Chrome'dagi nutqdan-matnga funksiyasiga tayanadi, talaffuzni baholamaydi.
+
+## Kontent
+- Testlar `content/` papkasida, tekshirish: `npm run check:content`. Bu fayllardagi o'zgarish keyingi deployda bazaga tushadi.
+- Admin paneldan ham bitta mashq (JSON) qo'shish, yashirish mumkin.
+- Matnlar, audio va grafiklardagi raqamlar shu loyiha uchun yozilgan. Rasmiy IELTS materiali ishlatilmagan.

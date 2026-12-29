@@ -1,0 +1,17 @@
+export const BRAND="Mukhammadrizo's IELTS";
+export type Skill="listening"|"reading"|"writing"|"speaking";
+export type Group={kind:"gaps"|"choice"|"match"|"tfng";head:string;title?:string;lines?:string[];labels?:string[];options?:string[];heading?:boolean;items?:{n:number;q:string;o?:string[]}[]};
+export type Item={id:string;skill:Skill;pool:"practice"|"mock";part?:number;task?:number;title:string;topic:string;minutes:number;
+ audio?:string;transcript?:[string,string][];passage?:{l?:string;t:string}[];groups?:Group[];answers?:Record<string,string[]>;explain?:Record<string,string>;
+ prompt?:string;minWords?:number;chart?:{type:"bar"|"line";unit:string;x:string[];series:{name:string;v:number[]}[]};
+ questions?:string[];cue?:string[];prepSec?:number;answerSec?:number};
+export type Section={skill:Skill;minutes:number;items:string[]};
+export type Mock={id:string;exam:string;title:string;sections:Section[]};
+export type Answers=Record<string,Record<string,string>>;
+export type ItemResult={skill:Skill;correct:number;total:number;marks:Record<string,boolean>;kinds:Record<string,[number,number]>};
+export type Result={items:Record<string,ItemResult>;bands:Partial<Record<Skill,number>>};
+export type Attempt={id:string;user_id:number;kind:"practice"|"mock";ref:string;title:string;sections:Section[];section:number;section_started:Date|null;answers:Answers;result:Result|null;created_at:Date;finished_at:Date|null};
+export type Eval={id:number;attempt_id:string;user_id:number;item_id:string;skill:Skill;status:"pending"|"running"|"done"|"empty";source:string|null;scores:Record<string,number>|null;feedback:{summary:string;good?:string[];improve?:string[];fixes?:{from:string;to:string;why:string}[]}|null;band:string|null};
+export const SKILLS:Skill[]=["listening","reading","writing","speaking"];
+export const SKILL_NAME:Record<Skill,string>={listening:"Listening",reading:"Reading",writing:"Writing",speaking:"Speaking"};
+export const KIND_NAME:Record<string,string>={gaps:"Bo‘sh joyni to‘ldirish",choice:"Variant tanlash",match:"Moslashtirish",tfng:"True / False / Not Given"};

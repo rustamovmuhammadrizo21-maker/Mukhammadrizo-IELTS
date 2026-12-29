@@ -1,0 +1,2 @@
+"use client"; import Link from "next/link"; import {usePathname} from "next/navigation";
+export function NavLinks({admin}:{admin:boolean}){const p=usePathname();return <nav className="main" aria-label="Asosiy">{[["/dashboard","Dashboard"],["/mashq","Mashq"],["/mock","Full mock"],...(admin?[["/admin","Admin"]]:[])].map(([h,t])=><Link key={h} href={h} aria-current={p.startsWith(h)?"page":undefined}>{t}</Link>)}</nav>}

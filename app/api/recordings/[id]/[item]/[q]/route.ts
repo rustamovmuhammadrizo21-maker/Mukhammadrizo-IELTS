@@ -1,0 +1,4 @@
+import {getUser} from "@/lib/auth"; import {one} from "@/lib/db";
+export async function GET(_:Request,{params}:{params:Promise<{id:string;item:string;q:string}>}){const p=await params,u=await getUser();if(!u||!/^[0-9a-f-]{36}$/.test(p.id)||!/^\d{1,2}$/.test(p.q))return new Response(null,{status:404});
+ const r=await one<{mime:string;data:Buffer}>("select r.mime,r.data from recordings r join attempts a on a.id=r.attempt_id where r.attempt_id=$1 and r.item_id=$2 and r.q=$3 and (a.user_id=$4 or $5)",[p.id,p.item,Number(p.q),u.id,u.role==="admin"]);
+ if(!r)return new Response(null,{status:404});return new Response(new Uint8Array(r.data),{headers:{"content-type":r.mime,"cache-control":"private, max-age=3600"}})}
