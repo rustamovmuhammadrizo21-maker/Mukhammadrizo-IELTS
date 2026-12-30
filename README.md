@@ -42,3 +42,4 @@ Google Cloud Console'da "Web application" turidagi OAuth client oching, "Authori
 - **Asoschi** ma'lumoti `lib/founder.ts` da, rasmi `public/founder/` da.
 - **Manzillar:** `/practice`, `/mock`, `/articles`, `/results`, `/students`, `/login`, `/signup`. Eski o'zbekcha manzillar shularga yo'naltiriladi (`next.config.mjs`).
 - **Logo** `components/ui.tsx` dagi `LogoMark`: M harfi to'rt chiziqdan (to'rt ko'nikma). Harakati `app/globals.css` oxiridagi `.lm` qoidalarida, uzluksiz. Brauzer belgisi `app/icon.svg` va `app/apple-icon.png`.
+- **Qo'llanmalar** `/guides`: matni `content/guides.ts` da, noldan yozilgan. Ovozli misollar `public/audio/guide/` da. Mehmonlarga ham ochiq. Dashboarddagi "How to answer" tugmasi zaif savol turi bo'limiga olib boradi.

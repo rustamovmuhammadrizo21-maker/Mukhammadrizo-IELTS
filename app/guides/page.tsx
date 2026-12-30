@@ -1,0 +1,4 @@
+import Link from "next/link"; import {GUIDES} from "@/content/guides"; import {SkillIcon} from "@/components/ui"; import {Icon} from "@/components/Icon"; import {SKILL_NAME} from "@/lib/types";
+export const metadata={title:"IELTS guides",description:"Free IELTS Listening and Reading guides: test format, every question type, examples and short tasks."};
+export default function P(){return <><div><h1>Guides</h1><p className="muted">How the test works and how to answer each question type, with short tasks to try.</p></div>
+ <div className="two">{GUIDES.map(g=><section key={g.slug} className="panel guidecard"><SkillIcon s={g.slug}/><h2><Link href={`/guides/${g.slug}`}>{SKILL_NAME[g.slug]}</Link></h2><p className="muted">{g.lead}</p><ul>{g.sections.slice(1,-2).map(s=><li key={s.id}><Link href={`/guides/${g.slug}#${s.id}`}>{s.h}</Link></li>)}</ul><Link className="btn" href={`/guides/${g.slug}`}>Read the guide<Icon n="arrow"/></Link></section>)}</div></>}

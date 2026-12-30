@@ -1,0 +1,3 @@
+import {getUser} from "@/lib/auth"; import {Shell} from "@/components/Shell"; import {SiteHeader,ScrollTop} from "@/components/SiteHeader"; import {BigFooter} from "@/components/Footer"; import {WebBackground} from "@/components/WebBackground";
+/** Qo'llanmalar hammaga ochiq: kirganlarga yon menyu bilan, mehmonlarga sayt menyusi bilan */
+export default async function L({children}:{children:React.ReactNode}){const u=await getUser();return u?<Shell u={u}>{children}</Shell>:<div className="guest"><WebBackground full/><SiteHeader signedIn={false}/><main className="page">{children}</main><BigFooter signedIn={false}/><ScrollTop/></div>}
