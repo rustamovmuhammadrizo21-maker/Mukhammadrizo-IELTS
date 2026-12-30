@@ -114,3 +114,12 @@ dialog{border:0;border-radius:24px;padding:1.6rem;max-width:min(460px,calc(100vw
 .target label{display:inline-flex;align-items:center;gap:.7rem}.auth h1{font-size:1.75rem}.auth h1+p{margin-top:-.7rem}.streak .target{justify-content:flex-start}.streak .target [role=status]{order:0;text-align:left}
 @media(max-width:350px){.sitebar .logo svg{display:none}}
 .target label{white-space:nowrap}.gap input{line-height:1.4}.why b{margin-right:.25rem}
+/* ===== Logo: uzluksiz harakat ===== */
+.lm path[class]{stroke-dasharray:100 300}.lm-d,.lm-r{transform-box:fill-box;transform-origin:center}.lm-d{animation:lm-d 6s ease-in-out infinite}.lm-r{opacity:0;animation:lm-r 6s ease-out infinite}.lm .lm-1{animation:lm-1 6s cubic-bezier(.45,.05,.4,1) infinite}.lm .lm-2{animation:lm-2 6s cubic-bezier(.45,.05,.4,1) infinite}.lm .lm-3{animation:lm-3 6s cubic-bezier(.45,.05,.4,1) infinite}.lm .lm-4{animation:lm-4 6s cubic-bezier(.45,.05,.4,1) infinite}
+@keyframes lm-1{0%{stroke-dashoffset:101;opacity:0}.4%{opacity:1}6%,68%{stroke-dashoffset:0;opacity:1}74.6%{opacity:1}75%,100%{stroke-dashoffset:-101;opacity:0}}
+@keyframes lm-2{0%,6%{stroke-dashoffset:101;opacity:0}6.4%{opacity:1}12%,75%{stroke-dashoffset:0;opacity:1}81.6%{opacity:1}82%,100%{stroke-dashoffset:-101;opacity:0}}
+@keyframes lm-3{0%,12%{stroke-dashoffset:101;opacity:0}12.4%{opacity:1}18%,82%{stroke-dashoffset:0;opacity:1}88.6%{opacity:1}89%,100%{stroke-dashoffset:-101;opacity:0}}
+@keyframes lm-4{0%,18%{stroke-dashoffset:101;opacity:0}18.4%{opacity:1}25%,89%{stroke-dashoffset:0;opacity:1}96.6%{opacity:1}97%,100%{stroke-dashoffset:-101;opacity:0}}
+@keyframes lm-d{0%,21%{transform:none}26%{transform:translateY(-8px)}30%{transform:translateY(2px) scale(1.12,.86)}33%{transform:translateY(-2px)}36%,100%{transform:none}}
+@keyframes lm-r{0%,29%{transform:scale(.9);opacity:0}30%{opacity:.8}44%,100%{transform:scale(2.3);opacity:0}}
+@media(prefers-reduced-motion:reduce){.lm *{animation:none!important}}

@@ -1,5 +1,8 @@
 import Link from "next/link"; import {BRAND,type Item,type Skill} from "@/lib/types";
-export const Logo=({href="/"}:{href?:string})=><Link href={href} className="logo" aria-label={`${BRAND}, home`}><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden><rect x=".5" y=".5" width="35" height="35" rx="10" fill="#03060f" stroke="#2b4fae"/><path d="M8 26l7-7 5 4 8-12" stroke="#fff" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" fill="none"/><circle cx="28" cy="11" r="4" fill="#6b97ff"/></svg><span>Mukhammadrizo&apos;s <em>IELTS</em></span></Link>;
+/** Logo: M harfi to'rt chiziqdan (Listening, Reading, Writing, Speaking). Harakati globals.css'dagi .lm qoidalarida, uzluksiz */
+const LM:[string,string][]=[["M25 73V36","#2350d8"],["M25 36L50 61","#4a7cf5"],["M50 61L75 36","#7ea6ff"],["M75 36V73","#c4d7ff"]];
+export const LogoMark=({size=36}:{size?:number})=><svg className="lm" width={size} height={size} viewBox="0 0 100 100" fill="none" strokeLinecap="round" strokeLinejoin="round" aria-hidden><rect x="1.500" y="1.500" width="97" height="97" rx="26" fill="#03060f" stroke="#2b4fae" strokeWidth="3"/><path d="M25 73V36L50 61 75 36V73" stroke="#1b2f66" strokeWidth="13"/>{LM.map(([d,c],i)=><path key={d} className={`lm-${i+1}`} d={d} pathLength={100} stroke={c} strokeWidth="13"/>)}<circle className="lm-r" cx="50" cy="31" r="8" stroke="#fff" strokeWidth="2"/><circle className="lm-d" cx="50" cy="31" r="8" fill="#fff"/></svg>;
+export const Logo=({href="/"}:{href?:string})=><Link href={href} className="logo" aria-label={`${BRAND}, home`}><LogoMark/><span>Mukhammadrizo&apos;s <em>IELTS</em></span></Link>;
 /** Belgi: 0–9 band chizg'ichi */
 export function Ruler({value,target,label}:{value:number|null;target?:number;label?:string}){
  const x=(v:number)=>12+v*(576/9);

@@ -41,3 +41,4 @@ Google Cloud Console'da "Web application" turidagi OAuth client oching, "Authori
 - **Ranglar** `app/globals.css` faylining boshida: 1-qatorda qora, 2-qatorda yorug' rejim. Asosiy ko'k `--fill` (tugmalar), `--acc` (matn va belgilar), `--glow` (burchakdagi nur). Yashil faqat to'g'ri javob, qizil xato, to'q sariq esa maqsad va streak uchun.
 - **Asoschi** ma'lumoti `lib/founder.ts` da, rasmi `public/founder/` da.
 - **Manzillar:** `/practice`, `/mock`, `/articles`, `/results`, `/students`, `/login`, `/signup`. Eski o'zbekcha manzillar shularga yo'naltiriladi (`next.config.mjs`).
+- **Logo** `components/ui.tsx` dagi `LogoMark`: M harfi to'rt chiziqdan (to'rt ko'nikma). Harakati `app/globals.css` oxiridagi `.lm` qoidalarida, uzluksiz. Brauzer belgisi `app/icon.svg` va `app/apple-icon.png`.
