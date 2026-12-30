@@ -1,3 +1,0 @@
-import {ActionForm} from "./ActionForm"; import {deleteAchievement} from "@/app/center-actions";
-export type Ach={id:number;teacher_id:number;kind:string;title:string;by_whom:string;year:number;img:boolean};
-export const Achievements=({as,edit}:{as:Ach[];edit?:boolean})=><ul className="ach">{as.map(a=><li key={a.id}>{a.img&&<a href={`/api/yutuq/${a.id}`}><img src={`/api/yutuq/${a.id}`} alt={`${a.kind}: ${a.title}`} loading="lazy"/></a>}<b>{a.title}</b><small>{[a.kind,a.by_whom,a.year].filter(Boolean).join(" · ")}</small>{edit&&<ActionForm action={deleteAchievement} submit="O‘chirish" kind="link" confirm={`“${a.title}” o‘chirilsinmi? Uni qaytarib bo‘lmaydi.`}><input type="hidden" name="id" value={a.id}/></ActionForm>}</li>)}</ul>;

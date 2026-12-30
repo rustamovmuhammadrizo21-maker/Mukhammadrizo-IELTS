@@ -15,4 +15,3 @@ export type Eval={id:number;attempt_id:string;user_id:number;item_id:string;skil
 export const SKILLS:Skill[]=["listening","reading","writing","speaking"];
 export const SKILL_NAME:Record<Skill,string>={listening:"Listening",reading:"Reading",writing:"Writing",speaking:"Speaking"};
 export const KIND_NAME:Record<string,string>={gaps:"Bo‘sh joyni to‘ldirish",choice:"Variant tanlash",match:"Moslashtirish",tfng:"True / False / Not Given"};
-export type FormState={error?:string;ok?:string;link?:string;username?:string;name?:string}|null;

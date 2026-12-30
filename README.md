@@ -21,21 +21,15 @@ Google Cloud Console'da "Web application" turidagi OAuth client oching, "Authori
 ## AI baho
 `ANTHROPIC_API_KEY` kiritilsa yoqiladi (pullik). `AI_USER_DAILY` va `AI_TOTAL_DAILY` kunlik chegarani belgilaydi. Kalit bo'lmasa, Writing va Speaking `/admin` da qo'lda baholanadi. Speaking uchun AI Chrome'dagi nutqdan-matnga funksiyasiga tayanadi, talaffuzni baholamaydi.
 
-## O'quv markazi boshqaruvi
-| Rol | Nima qiladi |
-|---|---|
-| Admin | Hammasi: odamlar, guruhlar, davomat, to'lov, sozlamalar |
-| Bosh o'qituvchi | Barcha guruh, davomat va odamlarni ko'radi, kurs qo'shadi. Pulni ko'rmaydi |
-| O'qituvchi | O'z guruhlari: davomat (2 kun ichida tuzatadi), uy vazifasi, Writing va Speaking bahosi, profili |
-| O'quvchi | Testlar, vazifalari, davomati va to'lovi |
-| Ota-ona | Faqat o'z farzandi |
-
-- To'lov = qatnashgan darslar ("keldi" va "kechikdi") × dars narxi. Narx davomat qilingan paytda yozib qo'yiladi, keyin o'zgarsa eski darslar hisobi o'zgarmaydi.
-- To'lov eng eski qarzdan boshlab yopiladi. Muddat keyingi oyning Sozlamalardagi kunigacha.
-- Hech narsa butunlay o'chmaydi: odam, guruh va kurs arxivlanadi, to'lov bekor qilinadi, davomat o'zgarishlari `attendance_log` da qoladi.
-- Hisob-kitob testlari: `npm test`.
-
 ## Kontent
 - Testlar `content/` papkasida, tekshirish: `npm run check:content`. Bu fayllardagi o'zgarish keyingi deployda bazaga tushadi.
 - Admin paneldan ham bitta mashq (JSON) qo'shish, yashirish mumkin.
 - Matnlar, audio va grafiklardagi raqamlar shu loyiha uchun yozilgan. Rasmiy IELTS materiali ishlatilmagan.
+
+## Dashboard
+
+- **Kunlik streak:** kun Toshkent vaqti bilan hisoblanadi. Bitta mashq yoki mock tugatilsa, kun hisobga o'tadi. Bo'sh topshirilgan ish hisoblanmaydi.
+- **Kunlik maqsad:** o'quvchi o'zi tanlaydi (1-10 ta mashq). Bitta full mock 4 ta mashqqa teng.
+- **Faollik kalendari, yutuqlar, mock o'sishi** `lib/streak.ts` va `components/Streak.tsx` da.
+- **O'quvchilar** bo'limi (`/oquvchilar`) faqat adminga ochiq. O'quvchi faqat o'z dashboardini ko'radi.
+- Tekshirish: `npm test`
