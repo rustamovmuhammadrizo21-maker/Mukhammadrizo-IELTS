@@ -1,0 +1,11 @@
+"use client";
+import {useRef,useState,useTransition} from "react"; import Link from "next/link"; import {submitArticle,type ArticleResult} from "@/app/article-actions";
+export function ArticleQuiz({slug,qs,best}:{slug:string;qs:{q:string;o:string[]}[];best:number|null}){const [v,setV]=useState<(number|null)[]>(qs.map(()=>null));const [r,setR]=useState<Extract<ArticleResult,{correct:number}>|null>(null);const [err,setErr]=useState("");const [busy,go]=useTransition();const top=useRef<HTMLHeadingElement>(null);
+ const left=v.filter(x=>x==null).length;
+ const send=()=>{if(left){setErr(`Yana ${left} ta savolga javob bering.`);return}setErr("");go(async()=>{try{const x=await submitArticle(slug,v as number[]);if("error" in x)setErr(x.error);else{setR(x);top.current?.focus();top.current?.scrollIntoView({block:"start"})}}catch{setErr("Saqlanmadi. Internetni tekshirib, qayta bosing.")}})};
+ const again=()=>{setV(qs.map(()=>null));setR(null);setErr("");top.current?.scrollIntoView({block:"start"})};
+ return <section className="panel aquiz"><h2 ref={top} tabIndex={-1}>{r?`Natija: ${r.correct}/${qs.length}`:"Savollar"}</h2>
+  <p className="muted" role="status">{r?r.correct===qs.length?"Hammasi to‘g‘ri. Maqola bugungi streakka yozildi.":"Maqola bugungi streakka yozildi. Izohlarni o‘qib chiqing.":best!=null?`Eng yaxshi natija: ${best}/${qs.length}. Qayta ishlab ko‘rishingiz mumkin.`:"Hamma savolga javob bersangiz, maqola streakka yoziladi."}</p>
+  {qs.map((x,i)=>{const k=r?.res[i];return <fieldset key={i} className="q" disabled={!!r||busy}><legend><b>{i+1}</b>{x.q}</legend><div className={"radios"+(x.o.length===3?" row":"")}>{x.o.map((o,j)=><label key={j} className={k?j===k.a?"ok":v[i]===j?"bad":"":""}><input type="radio" name={`a${i}`} checked={v[i]===j} onChange={()=>{setV(v.map((y,z)=>z===i?j:y));setErr("")}}/><span>{o}</span></label>)}</div>{k&&<p className="awhy"><b>{v[i]===k.a?"To‘g‘ri.":`To‘g‘ri javob: ${x.o[k.a]}.`}</b> {k.why}{k.quote&&<q lang="en">{k.quote}</q>}</p>}</fieldset>})}
+  {err&&<p className="error" role="alert">{err}</p>}
+  <div className="btns">{r?<><button className="btn" onClick={again}>Qayta ishlash</button><Link className="btn ghost" href="/maqolalar">Boshqa maqola</Link></>:<button className="btn" onClick={send} disabled={busy}>{busy?"Tekshirilmoqda…":"Javoblarni tekshirish"}</button>}</div></section>}

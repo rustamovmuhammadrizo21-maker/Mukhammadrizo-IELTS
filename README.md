@@ -32,4 +32,5 @@ Google Cloud Console'da "Web application" turidagi OAuth client oching, "Authori
 - **Kunlik maqsad:** o'quvchi o'zi tanlaydi (1-10 ta mashq). Bitta full mock 4 ta mashqqa teng.
 - **Faollik kalendari, yutuqlar, mock o'sishi** `lib/streak.ts` va `components/Streak.tsx` da.
 - **O'quvchilar** bo'limi (`/oquvchilar`) faqat adminga ochiq. O'quvchi faqat o'z dashboardini ko'radi.
+- **Maqolalar:** `content/articles.json` (muallif: Mukhammadrizo). Har birida matn, so‘zlar va 5 ta savol bor. Javoblar serverda tekshiriladi, o'qilgan maqola streakka 1 ta mashq bo'lib yoziladi.
 - Tekshirish: `npm test`

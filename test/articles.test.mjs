@@ -1,0 +1,4 @@
+import test from "node:test"; import assert from "node:assert/strict"; import fs from "node:fs";
+const A=JSON.parse(fs.readFileSync(new URL("../content/articles.json",import.meta.url)));
+test("maqolalar to'liq",()=>{assert.equal(new Set(A.map(a=>a.slug)).size,A.length);for(const a of A){assert.match(a.slug,/^[a-z0-9-]+$/);assert.ok(a.vocab.length>=5&&a.body.length>10);for(const v of a.vocab)assert.ok(v.w&&v.uz&&v.d&&v.ex,a.slug);for(const b of a.body)assert.ok(!!b.h!==!!b.t)}});
+test("savollar: javob bor, variantlar har xil, iqtibos matnda uchraydi",()=>{for(const a of A){const t=a.body.map(b=>b.t??b.h).join(" ").replace(/\s+/g," ");assert.equal(a.qs.length,5);for(const q of a.qs){assert.ok(q.o[q.a],q.q);assert.equal(new Set(q.o).size,q.o.length);assert.ok(q.why);if(q.quote)assert.ok(t.includes(q.quote),a.slug+": "+q.quote);if(["TRUE","FALSE"].includes(q.o[q.a]))assert.ok(q.quote,q.q)}}});

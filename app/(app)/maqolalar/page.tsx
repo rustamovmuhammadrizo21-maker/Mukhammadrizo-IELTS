@@ -1,0 +1,7 @@
+import Link from "next/link"; import {requireUser} from "@/lib/auth"; import {q} from "@/lib/db"; import {ARTICLES,TOPICS} from "@/lib/articles";
+export const metadata={title:"Maqolalar"};
+export default async function P({searchParams}:{searchParams:Promise<{mavzu?:string}>}){const u=await requireUser();const m=(await searchParams).mavzu;const t=typeof m==="string"&&Object.hasOwn(TOPICS,m)?m:"";
+ const best=new Map((await q<{slug:string;b:number}>("select slug,max(correct)::int b from article_reads where user_id=$1 group by slug",[u.id])).map(r=>[r.slug,r.b]));const as=ARTICLES.filter(a=>!t||a.topic===t),done=ARTICLES.filter(a=>best.has(a.slug)).length;
+ return <><div><h1>Maqolalar</h1><p className="muted">Ingliz tilida o‘qing, akademik so‘zlarni o‘rganing va 5 ta savolga javob bering. {done}/{ARTICLES.length} ta maqola o‘qilgan.</p></div>
+ <nav className="tabs" aria-label="Mavzular"><Link href="/maqolalar" aria-current={!t?"page":undefined}>Hammasi</Link>{Object.entries(TOPICS).map(([k,n])=><Link key={k} href={`/maqolalar?mavzu=${k}`} aria-current={k===t?"page":undefined}>{n}</Link>)}</nav>
+ <ul className="arts">{as.map(a=>{const b=best.get(a.slug);return <li key={a.slug}><Link className="panel" href={`/maqolalar/${a.slug}`}><span className="tag">{TOPICS[a.topic]}</span><h2 lang="en">{a.title}</h2><p className="muted">{a.min} daqiqa · {a.vocab.length} ta so‘z</p>{b!=null&&<p className="best">O‘qilgan, natija {b}/{a.qs.length}</p>}</Link></li>})}</ul></>}

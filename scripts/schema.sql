@@ -14,3 +14,5 @@ create table if not exists evals(id serial primary key, attempt_id uuid not null
 create index if not exists evals_user on evals(user_id);
 create index if not exists evals_status on evals(status,created_at);
 alter table users add column if not exists daily_goal int not null default 2 check(daily_goal between 1 and 10);
+create table if not exists article_reads(id serial primary key, user_id int not null references users on delete cascade, slug text not null, answers int[] not null, correct int not null, total int not null, created_at timestamptz not null default now());
+create index if not exists article_reads_user on article_reads(user_id,created_at);
