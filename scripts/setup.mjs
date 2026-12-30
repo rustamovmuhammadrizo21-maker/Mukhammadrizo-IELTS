@@ -9,5 +9,5 @@ for(const it of items)await c.query("insert into items(id,skill,pool,data) value
 for(const m of mocks)await c.query("insert into mocks(id,data) values($1,$2) on conflict(id) do update set data=excluded.data",[m.id,m]);
 const {ADMIN_USERNAME:u,ADMIN_PASSWORD:p}=process.env;
 if(u&&p){if(p.length<10){console.error("ADMIN_PASSWORD kamida 10 belgi bo'lsin");process.exit(1)}
- await c.query("insert into users(username,name,pass,role) values($1,'Admin',$2,'admin') on conflict(username) do nothing",[u.toLowerCase(),await hashPassword(p)])}
+ await c.query("insert into users(username,name,pass,role,roles) values($1,'Admin',$2,'admin','{admin}') on conflict(username) do nothing",[u.toLowerCase(),await hashPassword(p)])}
 await c.query("commit");await c.end();console.log(`Baza tayyor: ${items.length} ta mashq, ${mocks.length} ta mock`);

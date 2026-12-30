@@ -4,5 +4,3 @@ node_modules
 !.env.example
 *.tsbuildinfo
 next-env.d.ts
-demo/dist
-demo/fonts.css
