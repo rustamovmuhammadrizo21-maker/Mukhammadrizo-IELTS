@@ -34,3 +34,8 @@ Google Cloud Console'da "Web application" turidagi OAuth client oching, "Authori
 - **O'quvchilar** bo'limi (`/oquvchilar`) faqat adminga ochiq. O'quvchi faqat o'z dashboardini ko'radi.
 - **Maqolalar:** `content/articles.json` (muallif: Mukhammadrizo). Har birida matn, so‘zlar va 5 ta savol bor. Javoblar serverda tekshiriladi, o'qilgan maqola streakka 1 ta mashq bo'lib yoziladi.
 - Tekshirish: `npm test`
+
+## Ko'rinish
+
+- **Ranglar** `app/globals.css` faylining 1-2-qatorida (`--navy`, `--fill`, `--acc`). Shularni almashtirsangiz, butun sayt rangi o'zgaradi. Yashil faqat to'g'ri javob, qizil xato, to'q sariq esa maqsad va streak uchun.
+- **Asoschi** ma'lumoti `lib/founder.ts` da, rasmi `public/founder/` da.

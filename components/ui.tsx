@@ -1,5 +1,5 @@
 import Link from "next/link"; import {BRAND,type Item,type Skill} from "@/lib/types";
-export const Logo=({href="/"}:{href?:string})=><Link href={href} className="logo" aria-label={`${BRAND}, bosh sahifa`}><svg width="36" height="36" viewBox="0 0 36 36" aria-hidden><rect x=".5" y=".5" width="35" height="35" rx="10" fill="#04110c" stroke="#10b98155"/><path d="M9 25l6-6 5 3 8-11" stroke="#34d399" strokeWidth="1.500" fill="none"/><g fill="#34d399"><circle cx="9" cy="25" r="2"/><circle cx="15" cy="19" r="2.400"/><circle cx="20" cy="22" r="2"/></g><circle cx="28" cy="11" r="3" fill="#fff"/></svg><span>Mukhammadrizo&apos;s <em>IELTS</em></span></Link>;
+export const Logo=({href="/"}:{href?:string})=><Link href={href} className="logo" aria-label={`${BRAND}, bosh sahifa`}><svg width="34" height="34" viewBox="0 0 36 36" aria-hidden><rect x=".5" y=".5" width="35" height="35" rx="8" fill="#132c5c" stroke="#ffffff33"/><path d="M8 26l7-7 5 4 8-12" stroke="#fff" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round" fill="none"/><circle cx="28" cy="11" r="4" fill="#f2a93b"/></svg><span>Mukhammadrizo&apos;s <em>IELTS</em></span></Link>;
 /** Belgi: 0–9 band chizg'ichi */
 export function Ruler({value,target,label}:{value:number|null;target?:number;label?:string}){
  const x=(v:number)=>12+v*(576/9);

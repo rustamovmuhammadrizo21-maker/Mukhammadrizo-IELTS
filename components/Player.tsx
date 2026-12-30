@@ -26,7 +26,7 @@ export function Player(p:Props){
  const offs=useMemo(()=>{let o=0;return (items??[]).map(i=>{const s=o;o+=qn(i).length;return s})},[items]);
  useEffect(()=>{const k=ls.get("daraja-size");if(k)setSize(+k);setContrast(ls.get("daraja-contrast")==="1")},[]);
  const it=items?.[tab];
- if(!items||!it)return <main className="intro"><div className="intro-in"><p className="eyebrow">{p.title}{mock&&` · ${p.section+1}/${p.sections.length}-bo‘lim`}</p><h1>{SKILL_NAME[sec.skill]}</h1>
+ if(!items||!it)return <main className="intro"><div className="intro-in"><p className="eyebrow">{p.title}{mock&&`, ${p.section+1}/${p.sections.length}-bo‘lim`}</p><h1>{SKILL_NAME[sec.skill]}</h1>
   <ul>{(mock?INTRO[sec.skill]:sec.skill==="listening"?["Mashqda audioni to‘xtatish va qayta eshitish mumkin.","Tugatgach, javoblar va o‘zbekcha izohlar chiqadi."]:sec.skill==="speaking"?["Savolni eshiting va ovoz chiqarib javob bering.","Mikrofonga ruxsat kerak bo‘ladi."]:[sec.minutes?`Vaqt: ${sec.minutes} daqiqa. Tugaganda javoblar o‘zi topshiriladi.`:"Vaqt chegarasi yo‘q.",sec.skill==="reading"?"Tugatgach, javoblar va o‘zbekcha izohlar chiqadi.":"Tugatgach, ishingiz baholashga yuboriladi."]).map(t=><li key={t}>{t}</li>)}</ul>
   {err&&<p className="error" role="alert">{err}</p>}<div className="btns"><button className="btn" onClick={begin} disabled={busy}>{p.running?"Davom etish":"Boshlash"}</button><Link className="btn ghost" href={mock?"/mock":"/mashq?bolim="+sec.skill}>Chiqish</Link></div></div></main>;
  const total=items.reduce((n,i)=>n+qn(i).length,0),filled=items.reduce((n,i)=>n+qn(i).filter(x=>ans[i.id]?.[x]?.trim()).length,0);
