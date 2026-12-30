@@ -4,7 +4,7 @@ type Review={answers:Record<string,string[]>;explain:Record<string,string>;marks
 const L=(i:number)=>String.fromCharCode(65+i);
 export function Questions({item,offset,value,onChange,review}:{item:Item;offset:number;value:Record<string,string>;onChange?:(n:string,v:string)=>void;review?:Review}){
  const id=(n:number|string)=>`q-${item.id}-${n}`,num=(n:number|string)=>Number(n)+offset,ro=!!review;const cls=(n:number|string)=>review?(review.marks[n]?" ok":" bad"):"";
- const why=(n:number|string,g?:{options?:string[]})=>review&&<div className={"why"+cls(n)}><b>{review.marks[n]?"To‘g‘ri":`To‘g‘ri javob: ${review.answers[n][0]}${g?.options?`. ${g.options[review.answers[n][0].charCodeAt(0)-65]??""}`:""}`}</b> {review.explain?.[n]}</div>;
+ const why=(n:number|string,g?:{options?:string[]})=>review&&<div className={"why"+cls(n)}><b>{review.marks[n]?"Correct.":`Correct answer: ${review.answers[n][0]}${g?.options?`, ${g.options[review.answers[n][0].charCodeAt(0)-65]??""}`:""}.`}</b> {review.explain?.[n]}</div>;
  return <div className="qs">{item.groups!.map((g,gi)=>{
   const ns=g.kind==="gaps"?(g.lines??[]).flatMap(l=>[...l.matchAll(/\[\[(\d+)\]\]/g)].map(m=>+m[1])):g.items!.map(i=>i.n);const a=num(ns[0]),b=num(ns[ns.length-1]);
   return <section key={gi} className="group"><h3>{a===b?`Question ${a}`:`Questions ${a}–${b}`}</h3><p className="instr">{g.head}</p>

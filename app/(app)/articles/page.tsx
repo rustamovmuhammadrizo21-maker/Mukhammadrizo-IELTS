@@ -1,0 +1,7 @@
+import Link from "next/link"; import {requireUser} from "@/lib/auth"; import {q} from "@/lib/db"; import {ARTICLES,TOPICS} from "@/lib/articles";
+export const metadata={title:"Articles"};
+export default async function P({searchParams}:{searchParams:Promise<{topic?:string}>}){const u=await requireUser();const m=(await searchParams).topic;const t=typeof m==="string"&&Object.hasOwn(TOPICS,m)?m:"";
+ const best=new Map((await q<{slug:string;b:number}>("select slug,max(correct)::int b from article_reads where user_id=$1 group by slug",[u.id])).map(r=>[r.slug,r.b]));const as=ARTICLES.filter(a=>!t||a.topic===t),done=ARTICLES.filter(a=>best.has(a.slug)).length;
+ return <><div><h1>Articles</h1><p className="muted">Read, learn academic words and answer 5 questions. You have read {done} of {ARTICLES.length} articles.</p></div>
+ <nav className="tabs" aria-label="Topics"><Link href="/articles" aria-current={!t?"page":undefined}>All</Link>{Object.entries(TOPICS).map(([k,n])=><Link key={k} href={`/articles?topic=${k}`} aria-current={k===t?"page":undefined}>{n}</Link>)}</nav>
+ <ul className="rows arts">{as.map(a=>{const b=best.get(a.slug);return <li key={a.slug}><Link className="row" href={`/articles/${a.slug}`}><span><h2 lang="en">{a.title}</h2><span className="meta">{!t&&<span>{TOPICS[a.topic]}</span>}<span>{a.min} min</span></span></span>{b!=null&&<span className="donemark">Read, score {b}/{a.qs.length}</span>}</Link></li>})}</ul></>}

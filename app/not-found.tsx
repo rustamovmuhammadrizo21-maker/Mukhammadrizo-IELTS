@@ -1,1 +1,1 @@
-import Link from "next/link"; export default function N(){return <main className="intro"><div className="intro-in"><h1>Sahifa topilmadi</h1><p>Havola eskirgan yoki noto‘g‘ri yozilgan.</p><Link className="btn" href="/">Bosh sahifaga</Link></div></main>}
+import Link from "next/link"; export default function N(){return <main className="intro"><div className="intro-in"><h1>Page not found</h1><p>The link is old or was typed incorrectly.</p><Link className="btn" href="/">Go to the home page</Link></div></main>}

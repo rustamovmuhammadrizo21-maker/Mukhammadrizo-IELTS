@@ -1,0 +1,13 @@
+"use client";
+import {useEffect,useRef,useState} from "react"; import Link from "next/link"; import {Logo} from "./ui"; import {Icon} from "./Icon"; import {ThemeToggle} from "./ThemeToggle"; import {FOUNDER} from "@/lib/founder";
+const LINKS=[["#practice","Practice"],["#explanations","Explanations"],["#mock","Full mock"],["#founder","Founder"],["#questions","FAQ"]];
+/** Bosh sahifa menyusi (NeuroVortexEdu tuzilishida): ingichka qator, yopishqoq shaffof menyu va o'qish chizig'i */
+export function SiteHeader({signedIn}:{signedIn:boolean}){const [open,setOpen]=useState(false);const bar=useRef<HTMLElement>(null);
+ useEffect(()=>{const f=()=>{const h=document.documentElement.scrollHeight-innerHeight;if(bar.current)bar.current.style.transform=`scaleX(${h>0?Math.min(1,scrollY/h):0})`};f();addEventListener("scroll",f,{passive:true});addEventListener("resize",f);return()=>{removeEventListener("scroll",f);removeEventListener("resize",f)}},[]);
+ useEffect(()=>{if(!open)return;const k=(e:KeyboardEvent)=>{if(e.key==="Escape")setOpen(false)};addEventListener("keydown",k);return()=>removeEventListener("keydown",k)},[open]);
+ const auth=signedIn?<Link className="btn" href="/dashboard">Dashboard</Link>:<><Link className="btn ghost" href="/login">Log in</Link><Link className="btn" href="/signup">Sign up</Link></>;
+ return <><aside className="night topbar" aria-label="Contact"><div className="wrap"><span>Listening, Reading, Writing and Speaking practice</span><a href={`https://t.me/${FOUNDER.channel}`} target="_blank" rel="noopener noreferrer"><Icon n="send" s={14}/>@{FOUNDER.channel}</a></div></aside>
+ <header className="sitebar"><i ref={bar} className="progress" aria-hidden/><div className="wrap"><Logo/><nav className="links" aria-label="Main">{LINKS.map(([h,t])=><a key={h} href={h}>{t}</a>)}</nav><div className="acts"><ThemeToggle/><div className="authbtns">{auth}</div><button type="button" className="mode burger" aria-expanded={open} aria-label={open?"Close menu":"Open menu"} onClick={()=>setOpen(!open)}><Icon n={open?"close":"menu"} s={24}/></button></div></div>
+  {open&&<div className="drop"><nav className="wrap" aria-label="Menu">{LINKS.map(([h,t])=><a key={h} href={h} onClick={()=>setOpen(false)}>{t}</a>)}<div className="btns">{auth}</div></nav></div>}</header></>}
+export function ScrollTop(){const [on,setOn]=useState(false);useEffect(()=>{const f=()=>setOn(scrollY>600);f();addEventListener("scroll",f,{passive:true});return()=>removeEventListener("scroll",f)},[]);
+ return on?<button type="button" className="totop" aria-label="Back to top" onClick={()=>scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}><Icon n="up" s={20}/></button>:null}

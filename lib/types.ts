@@ -14,4 +14,4 @@ export type Attempt={id:string;user_id:number;kind:"practice"|"mock";ref:string;
 export type Eval={id:number;attempt_id:string;user_id:number;item_id:string;skill:Skill;status:"pending"|"running"|"done"|"empty";source:string|null;scores:Record<string,number>|null;feedback:{summary:string;good?:string[];improve?:string[];fixes?:{from:string;to:string;why:string}[]}|null;band:string|null};
 export const SKILLS:Skill[]=["listening","reading","writing","speaking"];
 export const SKILL_NAME:Record<Skill,string>={listening:"Listening",reading:"Reading",writing:"Writing",speaking:"Speaking"};
-export const KIND_NAME:Record<string,string>={gaps:"Bo‘sh joyni to‘ldirish",choice:"Variant tanlash",match:"Moslashtirish",tfng:"True / False / Not Given"};
+export const KIND_NAME:Record<string,string>={gaps:"Gap fill",choice:"Multiple choice",match:"Matching",tfng:"True / False / Not Given"};

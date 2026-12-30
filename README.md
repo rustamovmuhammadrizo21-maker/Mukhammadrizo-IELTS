@@ -31,11 +31,13 @@ Google Cloud Console'da "Web application" turidagi OAuth client oching, "Authori
 - **Kunlik streak:** kun Toshkent vaqti bilan hisoblanadi. Bitta mashq yoki mock tugatilsa, kun hisobga o'tadi. Bo'sh topshirilgan ish hisoblanmaydi.
 - **Kunlik maqsad:** o'quvchi o'zi tanlaydi (1-10 ta mashq). Bitta full mock 4 ta mashqqa teng.
 - **Faollik kalendari, yutuqlar, mock o'sishi** `lib/streak.ts` va `components/Streak.tsx` da.
-- **O'quvchilar** bo'limi (`/oquvchilar`) faqat adminga ochiq. O'quvchi faqat o'z dashboardini ko'radi.
+- **O'quvchilar** bo'limi (`/students`) faqat adminga ochiq. O'quvchi faqat o'z dashboardini ko'radi.
 - **Maqolalar:** `content/articles.json` (muallif: Mukhammadrizo). Har birida matn, so‘zlar va 5 ta savol bor. Javoblar serverda tekshiriladi, o'qilgan maqola streakka 1 ta mashq bo'lib yoziladi.
 - Tekshirish: `npm test`
 
 ## Ko'rinish
 
-- **Ranglar** `app/globals.css` faylining 1-2-qatorida (`--navy`, `--fill`, `--acc`). Shularni almashtirsangiz, butun sayt rangi o'zgaradi. Yashil faqat to'g'ri javob, qizil xato, to'q sariq esa maqsad va streak uchun.
+- Tuzilishi NeuroVortexEdu dizayni asosida, sayt tili inglizcha. Asosiy ko'rinish qora, yorug' rejim quyosh/oy tugmasida.
+- **Ranglar** `app/globals.css` faylining boshida: 1-qatorda qora, 2-qatorda yorug' rejim. Asosiy ko'k `--fill` (tugmalar), `--acc` (matn va belgilar), `--glow` (burchakdagi nur). Yashil faqat to'g'ri javob, qizil xato, to'q sariq esa maqsad va streak uchun.
 - **Asoschi** ma'lumoti `lib/founder.ts` da, rasmi `public/founder/` da.
+- **Manzillar:** `/practice`, `/mock`, `/articles`, `/results`, `/students`, `/login`, `/signup`. Eski o'zbekcha manzillar shularga yo'naltiriladi (`next.config.mjs`).

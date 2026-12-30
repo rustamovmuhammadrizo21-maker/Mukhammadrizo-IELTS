@@ -251,7 +251,7 @@
     ],
     "a": 1,
     "quote": "It measures change by frequency.",
-    "why": "Muallif miya o‘zgarishni davomiylik bilan emas, takrorlanish bilan o‘lchaydi deydi."
+    "why": "The author says the brain measures change by how often you do something, not by how long."
    },
    {
     "q": "Two hours a day adds up to more than 700 hours in a year.",
@@ -262,7 +262,7 @@
     ],
     "a": 0,
     "quote": "That’s 728 hours a year.",
-    "why": "Matnda 728 soat deyilgan, bu 700 dan ko‘p."
+    "why": "The text says 728 hours, which is more than 700."
    },
    {
     "q": "The man in Italy began learning the language before he moved there.",
@@ -273,7 +273,7 @@
     ],
     "a": 1,
     "quote": "moved there without speaking a single word",
-    "why": "U Italiyaga bitta so‘z ham bilmasdan ko‘chib borgan."
+    "why": "He moved to Italy without knowing a single word."
    },
    {
     "q": "The quiet man now earns more than his colleagues.",
@@ -284,7 +284,7 @@
     ],
     "a": 2,
     "quote": "Today, he leads meetings at work.",
-    "why": "Uning yig‘ilish o‘tkazishi aytilgan, maoshi haqida gap yo‘q."
+    "why": "We learn that he leads meetings, but his salary is not mentioned."
    },
    {
     "q": "According to the author, what do most people really lack?",
@@ -296,7 +296,7 @@
     ],
     "a": 2,
     "quote": "What they actually lack is continuity.",
-    "why": "Odamlar vaqtim yo‘q deb o‘ylaydi, aslida yetishmaydigani uzluksizlik."
+    "why": "People think they lack time, but what they really lack is continuity."
    }
   ]
  },
@@ -306,7 +306,7 @@
   "topic": "faith",
   "words": 1181,
   "min": 7,
-  "note": "Bu maqola muallifning diniy mulohazasi. Savollar faqat lug‘at bo‘yicha.",
+  "note": "This article is the author’s religious reflection. The questions test vocabulary only.",
   "body": [
    {
     "t": "For centuries, the Qur’an has been recited, memorized, studied, and lived by millions of people who did not require scientific confirmation to believe in its truth. Faith, in Islam, does not rest upon laboratories or microscopes. It rests upon revelation, sincerity, and submission. Yet Allah repeatedly invites human beings to think, to reflect, to observe the universe, and to use their intellect. The Qur’an speaks not only to the heart but also to the mind."
@@ -576,7 +576,7 @@
      "forensic"
     ],
     "a": 0,
-    "why": "Empirical – tajriba va kuzatuvga asoslangan."
+    "why": "Empirical means based on experience and observation."
    },
    {
     "q": "Which word describes methods used in legal investigation?",
@@ -587,7 +587,7 @@
      "neurological"
     ],
     "a": 2,
-    "why": "Forensic – sud ekspertizasiga oid. Barmoq izlari shu sohada ishlatiladi."
+    "why": "Forensic relates to scientific methods used to investigate crime. Fingerprints are one example."
    },
    {
     "q": "“Pain perception is a ___ process.” Which word fits best?",
@@ -598,7 +598,7 @@
      "forensic"
     ],
     "a": 0,
-    "why": "Og‘riqni sezish asab tizimiga bog‘liq, shuning uchun neurological."
+    "why": "Feeling pain depends on the nervous system, so neurological fits."
    },
    {
     "q": "A phenomenon is …",
@@ -609,7 +609,7 @@
      "a rule that must be followed"
     ],
     "a": 2,
-    "why": "Phenomenon – kuzatish mumkin bo‘lgan hodisa."
+    "why": "A phenomenon is something that can be observed."
    },
    {
     "q": "Which word is connected with the theory of knowledge?",
@@ -620,7 +620,7 @@
      "empirical"
     ],
     "a": 0,
-    "why": "Epistemological – bilish nazariyasiga oid."
+    "why": "Epistemological relates to the theory of knowledge."
    }
   ]
  },
@@ -630,7 +630,7 @@
   "topic": "growth",
   "words": 1297,
   "min": 7,
-  "note": "Bu maqola muallifning shaxsiy fikri.",
+  "note": "This article is the author’s personal opinion.",
   "body": [
    {
     "t": "Romantic relationships have been polished to a shine by movies, songs, social media and the collective mythology that “being with someone” is the natural destination of every young person’s life. People talk about finding their missing half as if they’re wandering around the world incomplete, waiting to be glued together by the warmth of someone else’s attention. But underneath this cultural perfume lies a set of truths we don’t say out loud because they’re inconvenient, because they shatter the fantasy, because they hold up a mirror to the compromises we make without realizing it."
@@ -808,7 +808,7 @@
     ],
     "a": 0,
     "quote": "It happens the way water shapes a rock",
-    "why": "O‘zlikni yo‘qotish suv toshni yemirganidek sekin kechadi deyilgan."
+    "why": "Losing yourself is slow, the way water wears down a rock."
    },
    {
     "q": "The musician’s girlfriend asked him to stop making music.",
@@ -819,7 +819,7 @@
     ],
     "a": 1,
     "quote": "It’s not like she asked me to stop making music",
-    "why": "U buni so‘ramagan, musiqachining o‘zida kuch qolmagan."
+    "why": "She did not ask him to. The musician himself had no energy left for it."
    },
    {
     "q": "One woman realised how dependent she was when her boyfriend had no phone signal.",
@@ -830,7 +830,7 @@
     ],
     "a": 0,
     "quote": "went on a three-day retreat with no phone signal",
-    "why": "Yigiti aloqasiz joyga uch kunga ketganda buni sezgan."
+    "why": "She noticed it when he spent three days in a place with no signal."
    },
    {
     "q": "What does the author say about compromise?",
@@ -842,7 +842,7 @@
     ],
     "a": 3,
     "quote": "Love thrives on compromise.",
-    "why": "Muallif murosani foydali deydi, lekin u cheklovga aylanishi mumkinligini ham aytadi."
+    "why": "The author says compromise is useful, but also that it can become a limit."
    },
    {
     "q": "Most relationships described in the article lasted less than a year.",
@@ -852,7 +852,7 @@
      "NOT GIVEN"
     ],
     "a": 2,
-    "why": "Munosabatlar qancha davom etgani haqida matnda gap yo‘q."
+    "why": "The text does not say how long the relationships lasted."
    }
   ]
  },
@@ -1060,7 +1060,7 @@
     ],
     "a": 2,
     "quote": "your brain has learned that your promises are unreliable",
-    "why": "Miya va’dalar ishonchsiz ekanini o‘rganib oladi."
+    "why": "The brain learns that these promises cannot be trusted."
    },
    {
     "q": "The student’s grades improved immediately after the first month.",
@@ -1071,7 +1071,7 @@
     ],
     "a": 1,
     "quote": "Not grades immediately, but posture.",
-    "why": "Avval baho emas, qaddi-qomati va ishonchi o‘zgargan."
+    "why": "What changed first was posture and confidence, not grades."
    },
    {
     "q": "The student studied for twenty minutes every day.",
@@ -1082,7 +1082,7 @@
     ],
     "a": 0,
     "quote": "the student committed to twenty minutes daily",
-    "why": "Matnda har kuni yigirma daqiqa deyilgan."
+    "why": "The text says twenty minutes daily."
    },
    {
     "q": "What should you do if you cannot keep a promise?",
@@ -1094,7 +1094,7 @@
     ],
     "a": 0,
     "quote": "I will do a smaller version today.",
-    "why": "Muallif va’dani jim tashlab ketmasdan, kichraytirib qayta kelishishni maslahat beradi."
+    "why": "The author advises renegotiating a smaller promise instead of quietly dropping it."
    },
    {
     "q": "Most successful people write their promises in a planner.",
@@ -1104,7 +1104,7 @@
      "NOT GIVEN"
     ],
     "a": 2,
-    "why": "Muvaffaqiyatli odamlarning qanchasi yozib yurishi haqida ma’lumot yo‘q."
+    "why": "There is no information about how many successful people write promises down."
    }
   ]
  },
@@ -1114,7 +1114,7 @@
   "topic": "health",
   "words": 861,
   "min": 5,
-  "note": "Umumiy ma’lumot, tibbiy maslahat emas.",
+  "note": "General information, not medical advice.",
   "body": [
    {
     "t": "Bread has survived empires, wars, famines, and revolutions. It has been broken at family tables, offered in temples, traded in markets, and blamed in diet trends. Few foods carry as much symbolism and controversy as bread. Some people treat it like comfort. Others treat it like poison. One group calls it essential fuel. Another calls it silent sabotage."
@@ -1343,7 +1343,7 @@
     ],
     "a": 3,
     "quote": "Bread is neither hero nor villain.",
-    "why": "Muallif nonni na yaxshi, na yomon deydi, hammasi qanday iste’mol qilishga bog‘liq."
+    "why": "The author calls bread neither good nor bad. It all depends on how you eat it."
    },
    {
     "q": "Whole grain bread gives steadier energy than refined bread.",
@@ -1354,7 +1354,7 @@
     ],
     "a": 0,
     "quote": "Whole grains digest more slowly, providing steadier energy.",
-    "why": "To‘liq donli non sekin hazm bo‘ladi va barqaror quvvat beradi."
+    "why": "Whole grain bread is digested slowly and gives steady energy."
    },
    {
     "q": "The author says one food alone is usually the cause of weight gain.",
@@ -1365,7 +1365,7 @@
     ],
     "a": 1,
     "quote": "weight gain is rarely caused by one food alone",
-    "why": "Matnda buning teskarisi aytilgan."
+    "why": "The text says the opposite."
    },
    {
     "q": "For whom is avoiding bread necessary?",
@@ -1377,7 +1377,7 @@
     ],
     "a": 3,
     "quote": "For people with celiac disease or true sensitivity, bread causes real harm.",
-    "why": "Seliakiya kasalligi bor odamlarga non haqiqatan zarar qiladi."
+    "why": "Bread is genuinely harmful for people with celiac disease."
    },
    {
     "q": "Bread is eaten more in Europe than in Asia.",
@@ -1387,7 +1387,7 @@
      "NOT GIVEN"
     ],
     "a": 2,
-    "why": "Matnda qit’alar solishtirilmagan."
+    "why": "The text does not compare the continents."
    }
   ]
  },
@@ -1397,7 +1397,7 @@
   "topic": "health",
   "words": 974,
   "min": 5,
-  "note": "Umumiy ma’lumot, tibbiy maslahat emas. Raqamlar taxminiy va ovqatdagi suvni ham o‘z ichiga oladi. Buyrak yoki yurak kasalligi bo‘lsa, shifokordan so‘rang.",
+  "note": "General information, not medical advice. The figures are approximate and include water from food. If you have kidney or heart disease, ask a doctor.",
   "body": [
    {
     "t": "Every human knows water matters. We hear it everywhere: stay hydrated, drink enough, keep your body fueled. Yet most people move through life half-hydrated, surviving on sips, not understanding the quiet biology happening inside them. Hydration isn’t just about quenching thirst. It’s about sustaining energy, sharpening clarity, stabilizing mood, and maintaining the internal systems that keep you alive without your permission."
@@ -1704,7 +1704,7 @@
     ],
     "a": 2,
     "quote": "A 60 kg person needs around 1.8 liters.",
-    "why": "60 kg uchun taxminan 1.8 litr berilgan."
+    "why": "For 60 kg, the article gives about 1.8 litres."
    },
    {
     "q": "The author believes everyone should drink exactly eight glasses a day.",
@@ -1715,7 +1715,7 @@
     ],
     "a": 1,
     "quote": "There is no perfect number that applies universally.",
-    "why": "Muallif hamma uchun bitta raqam yo‘q deydi."
+    "why": "The author says no single number is right for everyone."
    },
    {
     "q": "What helped the author’s friend with his afternoon crash?",
@@ -1727,7 +1727,7 @@
     ],
     "a": 3,
     "quote": "just more water",
-    "why": "Kofe va vitamin yordam bermagan, suvni ko‘paytirgach o‘tib ketgan."
+    "why": "Coffee and vitamins did not help. The problem went away when he drank more water."
    },
    {
     "q": "Drinking too much water too quickly can be dangerous.",
@@ -1738,7 +1738,7 @@
     ],
     "a": 0,
     "quote": "can dilute sodium levels in the body",
-    "why": "Ortiqcha suv qondagi natriyni suyultirib yuboradi."
+    "why": "Too much water dilutes the sodium in the blood."
    },
    {
     "q": "The friend stopped drinking coffee completely.",
@@ -1748,7 +1748,7 @@
      "NOT GIVEN"
     ],
     "a": 2,
-    "why": "Kofe yordam bermagani aytilgan, uni tashlagani haqida gap yo‘q."
+    "why": "We learn that coffee did not help, but not whether he gave it up."
    }
   ]
  },
@@ -1758,7 +1758,7 @@
   "topic": "health",
   "words": 1033,
   "min": 6,
-  "note": "Umumiy ma’lumot, tibbiy maslahat emas.",
+  "note": "General information, not medical advice.",
   "body": [
    {
     "h": "Not for a Month, Not for Summer, but for Life"
@@ -1990,7 +1990,7 @@
     ],
     "a": 0,
     "quote": "The biggest mistake people make is treating fitness as punishment.",
-    "why": "Eng katta xato sportni jazo deb bilish."
+    "why": "The biggest mistake is to see exercise as a punishment."
    },
    {
     "q": "Walking every day is better than running once a week, according to the author.",
@@ -2001,7 +2001,7 @@
     ],
     "a": 0,
     "quote": "Walking daily beats running once a week.",
-    "why": "Matnda aynan shu gap bor."
+    "why": "The text says exactly this."
    },
    {
     "q": "Muscles grow while a person is exercising.",
@@ -2012,7 +2012,7 @@
     ],
     "a": 1,
     "quote": "Muscles grow during rest.",
-    "why": "Mushaklar mashq paytida emas, dam olishda o‘sadi."
+    "why": "Muscles grow when you rest, not while you train."
    },
    {
     "q": "The person who began walking each morning used a tracking app.",
@@ -2023,7 +2023,7 @@
     ],
     "a": 1,
     "quote": "No tracking app.",
-    "why": "Matnda ilova ishlatmagani aytilgan."
+    "why": "The text says there was no tracking app."
    },
    {
     "q": "What changes about fitness as people get older?",
@@ -2035,7 +2035,7 @@
     ],
     "a": 1,
     "quote": "The goal shifts from appearance to function.",
-    "why": "Yosh o‘tgan sari maqsad ko‘rinishdan imkoniyatga o‘tadi."
+    "why": "With age, the goal moves from how you look to what you can do."
    }
   ]
  },
@@ -2045,7 +2045,7 @@
   "topic": "faith",
   "words": 1283,
   "min": 7,
-  "note": "Bu maqola muallifning diniy mulohazasi.",
+  "note": "This article is the author’s religious reflection.",
   "body": [
    {
     "t": "If someone today admits they spend long hours alone, or that they have no close friends, people often react with pity, surprise, or even judgment. Modern thinking has created the illusion that a person without a large circle of friends must be incomplete, lonely, or socially unsuccessful. But Islam does not measure a human being by the size of their social circle. Islam measures the soul by its sincerity, its taqwa, its inner steadiness, and its relationship with the Creator."
@@ -2253,7 +2253,7 @@
     ],
     "a": 2,
     "quote": "A space for reflection.",
-    "why": "Muallif buni mulohaza va kuchayish davri deydi."
+    "why": "The author calls it a time to reflect and grow stronger."
    },
    {
     "q": "According to the article, Islam discourages friendship.",
@@ -2264,7 +2264,7 @@
     ],
     "a": 1,
     "quote": "This does not mean that Islam discourages friendship.",
-    "why": "Matnda aynan buning teskarisi aytilgan."
+    "why": "The text says exactly the opposite."
    },
    {
     "q": "What does the author say about many modern friendships?",
@@ -2276,7 +2276,7 @@
     ],
     "a": 0,
     "quote": "Many so-called friendships today are superficial.",
-    "why": "Ko‘p do‘stliklar yuzaki deyilgan."
+    "why": "Many friendships are described as superficial."
    },
    {
     "q": "The university student in the example studies alone because nobody likes him.",
@@ -2287,7 +2287,7 @@
     ],
     "a": 1,
     "quote": "studies alone not because he is unwanted",
-    "why": "Uni yoqtirmasliklari sabab emas, guruhda chalg‘itadigan narsa ko‘p."
+    "why": "Being disliked is not the reason. There are too many distractions in a group."
    },
    {
     "q": "The Muslim convert later moved to another city.",
@@ -2297,7 +2297,7 @@
      "NOT GIVEN"
     ],
     "a": 2,
-    "why": "Uning boshqa shaharga ko‘chgani haqida ma’lumot yo‘q."
+    "why": "There is no information about moving to another city."
    }
   ]
  },
@@ -2550,7 +2550,7 @@
     ],
     "a": 0,
     "quote": "Like a compass in a forest",
-    "why": "Reja o‘rmondagi kompasga o‘xshatilgan: har qadamni aytmaydi, lekin adashtirmaydi."
+    "why": "A plan is like a compass in a forest: it does not show every step, but it stops you getting lost."
    },
    {
     "q": "The author recommends setting as many goals as possible.",
@@ -2561,7 +2561,7 @@
     ],
     "a": 1,
     "quote": "choose fewer goals but give them more attention",
-    "why": "Muallif kamroq maqsad tanlashni maslahat beradi."
+    "why": "The author advises choosing fewer goals."
    },
    {
     "q": "The university student had three priorities.",
@@ -2572,7 +2572,7 @@
     ],
     "a": 0,
     "quote": "they chose three priorities",
-    "why": "Uchta ustuvor yo‘nalish: sog‘liq, muntazam o‘qish va ibodat tartibi."
+    "why": "The three priorities were health, regular study and a prayer routine."
    },
    {
     "q": "What is the difference between motivation and systems?",
@@ -2584,7 +2584,7 @@
     ],
     "a": 2,
     "quote": "Motivation fades. Systems remain.",
-    "why": "Motivatsiya so‘nadi, tizim esa qoladi."
+    "why": "Motivation fades, but a system stays."
    },
    {
     "q": "The student deleted all social media accounts.",
@@ -2595,7 +2595,7 @@
     ],
     "a": 2,
     "quote": "Social media was restricted to specific hours.",
-    "why": "Cheklangani aytilgan, hisoblarini o‘chirgani haqida gap yo‘q."
+    "why": "Social media was limited, but nothing is said about deleting accounts."
    }
   ]
  },
@@ -2794,7 +2794,7 @@
     ],
     "a": 0,
     "quote": "a state where individuals underestimate their own power",
-    "why": "Odam kimdir yordam beradi deb o‘z kuchini past baholaydigan holat."
+    "why": "It is a state in which people wait for help and underestimate their own strength."
    },
    {
     "q": "Jamshid found a job as soon as he moved to the new city.",
@@ -2805,7 +2805,7 @@
     ],
     "a": 1,
     "quote": "he spent six months drifting between small side gigs",
-    "why": "U olti oy davomida mayda ishlar bilan yurgan."
+    "why": "He spent six months doing small jobs."
    },
    {
     "q": "What changed Jamshid’s situation?",
@@ -2817,7 +2817,7 @@
     ],
     "a": 1,
     "quote": "No one is coming. If I want a different life, I must build it myself.",
-    "why": "U hech kim kelmasligini tushunib, o‘zi harakat boshlagan."
+    "why": "He realised that nobody was coming and began to act himself."
    },
    {
     "q": "The author thinks discipline is more reliable than motivation.",
@@ -2828,7 +2828,7 @@
     ],
     "a": 0,
     "quote": "Motivation is unreliable. Discipline is dependable.",
-    "why": "Matnda motivatsiya ishonchsiz, intizom esa ishonchli deyilgan."
+    "why": "The text calls motivation unreliable and discipline dependable."
    },
    {
     "q": "Jamshid’s new job was in a bank.",
@@ -2839,7 +2839,7 @@
     ],
     "a": 2,
     "quote": "he secured a stable job",
-    "why": "Barqaror ish topgani aytilgan, qayerda ekani aytilmagan."
+    "why": "He found a stable job, but the text does not say where."
    }
   ]
  },
@@ -3032,7 +3032,7 @@
     ],
     "a": 2,
     "quote": "You cannot write down everything, so you choose what matters.",
-    "why": "Hammasini yozib bo‘lmaydi, muhimini tanlash esa o‘rganishning boshlanishi."
+    "why": "You cannot write everything down, and choosing what matters is where learning begins."
    },
    {
     "q": "The student with good notes was the fastest at solving equations.",
@@ -3043,7 +3043,7 @@
     ],
     "a": 1,
     "quote": "He wasn’t the fastest at solving equations",
-    "why": "U eng tez yechadigan ham emas edi."
+    "why": "He was not the fastest at solving equations."
    },
    {
     "q": "Which method is described as perfect for fast lectures?",
@@ -3055,7 +3055,7 @@
     ],
     "a": 2,
     "quote": "Flow notes are perfect during fast lectures.",
-    "why": "Tez ma’ruzalar uchun flow notes tavsiya qilingan."
+    "why": "Flow notes are recommended for fast lectures."
    },
    {
     "q": "The author believes there is only one correct way to take notes.",
@@ -3066,7 +3066,7 @@
     ],
     "a": 1,
     "quote": "There is no single correct method.",
-    "why": "Yagona to‘g‘ri usul yo‘q deyilgan."
+    "why": "The text says there is no single correct method."
    },
    {
     "q": "Handwritten notes are better than typed notes.",
@@ -3076,7 +3076,7 @@
      "NOT GIVEN"
     ],
     "a": 2,
-    "why": "Matnda qo‘lda yozish va kompyuterda yozish solishtirilmagan."
+    "why": "The text does not compare writing by hand with typing."
    }
   ]
  },
@@ -3086,7 +3086,7 @@
   "topic": "culture",
   "words": 858,
   "min": 5,
-  "note": "Muallif tahlili.",
+  "note": "This is the author’s own analysis.",
   "body": [
    {
     "t": "For nearly two decades, the Ellen DeGeneres Show was not just a television program. It was a ritual. Afternoon TV meant dancing entrances, generous giveaways, awkward celebrity games, and a promise of kindness wrapped in humor. People didn’t simply watch it. They trusted it. That trust is exactly what makes its ending so fascinating."
@@ -3279,7 +3279,7 @@
     ],
     "a": 3,
     "quote": "That contradiction damaged its credibility more than any scandal could.",
-    "why": "Mehribonlik obrazi bilan ichkaridagi holat orasidagi ziddiyat ishonchni buzgan."
+    "why": "The gap between the kind image and what happened behind the scenes destroyed trust."
    },
    {
     "q": "Viewership fell suddenly in the final seasons.",
@@ -3290,7 +3290,7 @@
     ],
     "a": 1,
     "quote": "viewership declined steadily. Not dramatically. Gradually.",
-    "why": "Tomoshabinlar soni birdan emas, asta-sekin kamaygan."
+    "why": "The number of viewers fell gradually, not suddenly."
    },
    {
     "q": "Why did one former fan stop watching?",
@@ -3302,7 +3302,7 @@
     ],
     "a": 0,
     "quote": "I stopped because I forgot.",
-    "why": "Muxlis jahl chiqqanidan emas, unutganidan ko‘rmay qo‘ygan."
+    "why": "The fan was not angry. They simply forgot about it."
    },
    {
     "q": "The author says the show changed television despite its ending.",
@@ -3313,7 +3313,7 @@
     ],
     "a": 0,
     "quote": "Despite its ending, the Ellen Show changed television.",
-    "why": "Muallif ko‘rsatuv televideniyeni o‘zgartirganini tan oladi."
+    "why": "The author accepts that the show changed television."
    },
    {
     "q": "The final episode was watched by more than a million people.",
@@ -3323,7 +3323,7 @@
      "NOT GIVEN"
     ],
     "a": 2,
-    "why": "Oxirgi sonni necha kishi ko‘rgani aytilmagan."
+    "why": "The text does not say how many people watched the last episode."
    }
   ]
  },
@@ -3462,7 +3462,7 @@
     ],
     "a": 3,
     "quote": "immersion is much more psychological than physical",
-    "why": "Tilga sho‘ng‘ish joydan ko‘ra ruhiy holatga bog‘liq deyilgan."
+    "why": "Immersion depends more on your state of mind than on where you are."
    },
    {
     "q": "Emotion helps people remember new words.",
@@ -3473,7 +3473,7 @@
     ],
     "a": 0,
     "quote": "emotion acts as a catalyst for memory",
-    "why": "His-tuyg‘u xotirani kuchaytiradi."
+    "why": "Emotion strengthens memory."
    },
    {
     "q": "According to the author, fluency arrives quickly with regular practice.",
@@ -3484,7 +3484,7 @@
     ],
     "a": 1,
     "quote": "There is a seductive myth that fluency arrives quickly",
-    "why": "Muallif buni afsona deb ataydi."
+    "why": "The author calls this a myth."
    },
    {
     "q": "Why do many learners give up?",
@@ -3496,7 +3496,7 @@
     ],
     "a": 2,
     "quote": "they misinterpret this discomfort as failure",
-    "why": "Ular qiyinchilikni muvaffaqiyatsizlik deb tushunadi."
+    "why": "They mistake difficulty for failure."
    },
    {
     "q": "Japanese is harder to learn than Italian.",
@@ -3506,7 +3506,7 @@
      "NOT GIVEN"
     ],
     "a": 2,
-    "why": "Ikki til tilga olingan, lekin qiyinligi solishtirilmagan."
+    "why": "Both languages are mentioned, but their difficulty is not compared."
    }
   ]
  },
@@ -3693,7 +3693,7 @@
     ],
     "a": 0,
     "quote": "They built roads, drainage systems, and urban layouts that Rome later adopted",
-    "why": "Rim etrusklardan yo‘l, drenaj va shahar tuzilishini olgan."
+    "why": "Rome took roads, drainage and city layouts from the Etruscans."
    },
    {
     "q": "The Western Roman Empire collapsed suddenly.",
@@ -3704,7 +3704,7 @@
     ],
     "a": 1,
     "quote": "The fall of the Western Roman Empire was not sudden.",
-    "why": "Qulash sekin va murakkab kechgan."
+    "why": "The fall was slow and complicated."
    },
    {
     "q": "Which city was the centre of banking and art?",
@@ -3716,7 +3716,7 @@
     ],
     "a": 1,
     "quote": "Florence became the heart of banking and art.",
-    "why": "Bank ishi va san’at markazi Florensiya bo‘lgan. Venetsiya dengiz savdosi bilan mashhur edi."
+    "why": "Florence was the centre of banking and art. Venice was known for sea trade."
    },
    {
     "q": "Italy became a republic after the Second World War.",
@@ -3727,7 +3727,7 @@
     ],
     "a": 0,
     "quote": "Italy became a republic in 1946.",
-    "why": "1946-yil Ikkinchi jahon urushidan keyin."
+    "why": "1946 was just after the Second World War."
    },
    {
     "q": "Garibaldi was born in Florence.",
@@ -3737,7 +3737,7 @@
      "NOT GIVEN"
     ],
     "a": 2,
-    "why": "Garibaldi tilga olingan, tug‘ilgan joyi aytilmagan."
+    "why": "Garibaldi is mentioned, but his birthplace is not."
    }
   ]
  },
@@ -3909,7 +3909,7 @@
     ],
     "a": 0,
     "quote": "he began transforming war surplus engines into agricultural machines",
-    "why": "U urushdan qolgan motorlardan qishloq xo‘jaligi mashinalari yasagan."
+    "why": "He built farm machines from engines left over from the war."
    },
    {
     "q": "Ferruccio started his company because he wanted to win races.",
@@ -3920,7 +3920,7 @@
     ],
     "a": 1,
     "quote": "He had no interest in racing at all.",
-    "why": "Poygaga umuman qiziqmagan, qulay va kuchli mashina yasamoqchi bo‘lgan."
+    "why": "He had no interest in racing. He wanted to build a comfortable, powerful car."
    },
    {
     "q": "What was Lamborghini’s first production car?",
@@ -3932,7 +3932,7 @@
     ],
     "a": 0,
     "quote": "the 350 GT, its first production car",
-    "why": "Birinchi seriyali mashina 1964-yilgi 350 GT."
+    "why": "The first production car was the 350 GT of 1964."
    },
    {
     "q": "Audi took over the company in 1998.",
@@ -3943,7 +3943,7 @@
     ],
     "a": 0,
     "quote": "before Audi finally took over in 1998",
-    "why": "Matnda 1998-yil deyilgan."
+    "why": "The text gives the year 1998."
    },
    {
     "q": "The Miura was more expensive than any Ferrari of its time.",
@@ -3953,7 +3953,7 @@
      "NOT GIVEN"
     ],
     "a": 2,
-    "why": "Narxlar solishtirilmagan."
+    "why": "The text does not compare prices."
    }
   ]
  },
@@ -4110,7 +4110,7 @@
     ],
     "a": 2,
     "quote": "leaving him in the care of his grandmother",
-    "why": "Otasi tug‘ilishidan oldin vafot etgan, onasi qayta turmush qurgan, uni buvisi boqqan."
+    "why": "His father died before he was born and his mother remarried, so his grandmother raised him."
    },
    {
     "q": "Newton was the only person who worked on calculus.",
@@ -4121,7 +4121,7 @@
     ],
     "a": 1,
     "quote": "He co-invented calculus, independently of Leibniz.",
-    "why": "Leybnits ham mustaqil ravishda ishlab chiqqan."
+    "why": "Leibniz also developed it independently."
    },
    {
     "q": "What did Newton show with prisms?",
@@ -4133,7 +4133,7 @@
     ],
     "a": 0,
     "quote": "white light is composed of a spectrum of colors",
-    "why": "Oq yorug‘lik ko‘p ranglardan iborat ekanini ko‘rsatgan."
+    "why": "He showed that white light is made up of many colours."
    },
    {
     "q": "Space engineers still use Newton’s laws today.",
@@ -4144,7 +4144,7 @@
     ],
     "a": 0,
     "quote": "Every trajectory calculated for rockets, satellites, and spacecraft relies on Newton’s laws.",
-    "why": "Raketa va sun’iy yo‘ldosh yo‘li shu qonunlar bilan hisoblanadi."
+    "why": "The paths of rockets and satellites are calculated with these laws."
    },
    {
     "q": "Newton visited Galileo in Italy.",
@@ -4155,7 +4155,7 @@
     ],
     "a": 2,
     "quote": "he immersed himself in the works of Galileo",
-    "why": "Asarlarini o‘qigani aytilgan, uchrashgani haqida gap yo‘q."
+    "why": "We learn that he read Galileo’s works, not that they met."
    }
   ]
  },
@@ -4165,7 +4165,7 @@
   "topic": "culture",
   "words": 679,
   "min": 4,
-  "note": "Maqoladagi raqamlar 2025-yil oxiridagi holat.",
+  "note": "The figures in this article are from the end of 2025.",
   "body": [
    {
     "h": "Cristiano Ronaldo or Lionel Messi"
@@ -4355,7 +4355,7 @@
     ],
     "a": 3,
     "quote": "Lionel Messi has won the Ballon d’Or eight times",
-    "why": "Messida sakkizta, Ronalduda beshta."
+    "why": "Messi has eight and Ronaldo has five."
    },
    {
     "q": "Ronaldo has won league titles in three countries mentioned in the article.",
@@ -4366,7 +4366,7 @@
     ],
     "a": 0,
     "quote": "League titles in England, Spain, and Italy.",
-    "why": "Angliya, Ispaniya va Italiya."
+    "why": "The countries are England, Spain and Italy."
    },
    {
     "q": "Messi has more goals for his country than Ronaldo has for Portugal.",
@@ -4377,7 +4377,7 @@
     ],
     "a": 1,
     "quote": "Ronaldo is the all-time top scorer in international football",
-    "why": "Terma jamoalar bo‘yicha eng ko‘p gol Ronalduda."
+    "why": "Ronaldo has scored the most goals in international football."
    },
    {
     "q": "How did Messi adapt as he got older?",
@@ -4389,7 +4389,7 @@
     ],
     "a": 3,
     "quote": "He adapted by slowing the game, not his impact.",
-    "why": "U o‘yin sur’atini pasaytirgan, ta’sirini emas."
+    "why": "He slowed the game down, but his impact stayed the same."
    },
    {
     "q": "The two players have been close friends since childhood.",
@@ -4399,7 +4399,7 @@
      "NOT GIVEN"
     ],
     "a": 2,
-    "why": "Ularning do‘stligi haqida ma’lumot yo‘q."
+    "why": "There is no information about their friendship."
    }
   ]
  },
@@ -4646,7 +4646,7 @@
     ],
     "a": 2,
     "quote": "their hearts would be weighed against the feather of Ma’at",
-    "why": "Yurak Maat patiga qarshi tortilgan."
+    "why": "The heart was weighed against the feather of Ma’at."
    },
    {
     "q": "At first, ordinary people were expected to reach the afterlife in the same way as kings.",
@@ -4657,7 +4657,7 @@
     ],
     "a": 1,
     "quote": "Egypt gradually expanded the concept of the afterlife to common people",
-    "why": "Bu tushuncha oddiy odamlarga asta-sekin yoyilgan."
+    "why": "The idea spread to ordinary people only gradually."
    },
    {
     "q": "Why did the Egyptians preserve the body?",
@@ -4669,7 +4669,7 @@
     ],
     "a": 1,
     "quote": "Without physical preservation, the soul could become lost",
-    "why": "Tana saqlanmasa, ruh adashib qoladi deb ishonishgan."
+    "why": "They believed the soul would be lost if the body was not preserved."
    },
    {
     "q": "Families brought offerings to the tombs of their relatives.",
@@ -4680,7 +4680,7 @@
     ],
     "a": 0,
     "quote": "Families visited tombs with offerings",
-    "why": "Oilalar qabrlarga nazr-hadya bilan borgan."
+    "why": "Families took offerings to the tombs."
    },
    {
     "q": "Building one pyramid took more than thirty years.",
@@ -4690,7 +4690,7 @@
      "NOT GIVEN"
     ],
     "a": 2,
-    "why": "Qurilish muddati aytilmagan."
+    "why": "The text does not say how long building took."
    }
   ]
  },
@@ -4904,7 +4904,7 @@
     ],
     "a": 2,
     "quote": "they deteriorate from within",
-    "why": "Imperiyalar avval ichidan yemiriladi."
+    "why": "Empires first decay from the inside."
    },
    {
     "q": "Rome wanted to rule the world from the very beginning.",
@@ -4915,7 +4915,7 @@
     ],
     "a": 1,
     "quote": "It didn’t start by wanting to rule the world.",
-    "why": "Rim avval shunchaki omon qolishga harakat qilgan."
+    "why": "At first, Rome was only trying to survive."
    },
    {
     "q": "What does the author mean by “overextension”?",
@@ -4927,7 +4927,7 @@
     ],
     "a": 3,
     "quote": "You can expand faster than you can manage.",
-    "why": "Boshqarib bo‘lmaydigan darajada tez kengayish."
+    "why": "It means growing too fast to stay in control."
    },
    {
     "q": "The Mongols built efficient communication systems.",
@@ -4938,7 +4938,7 @@
     ],
     "a": 0,
     "quote": "efficient communication, flexible military structures, mobile strategies",
-    "why": "Mo‘g‘ullar samarali aloqa tizimini yaratgan."
+    "why": "The Mongols created an efficient communication system."
    },
    {
     "q": "The Ottoman Empire lasted longer than the British Empire.",
@@ -4948,7 +4948,7 @@
      "NOT GIVEN"
     ],
     "a": 2,
-    "why": "Ikki imperiyaning davomiyligi solishtirilmagan."
+    "why": "The text does not compare how long the two empires lasted."
    }
   ]
  },
@@ -5180,7 +5180,7 @@
     ],
     "a": 3,
     "quote": "The storms that wrecked the Mongol fleets",
-    "why": "Flotni bo‘ronlar vayron qilgan."
+    "why": "Storms destroyed the fleets."
    },
    {
     "q": "The Mongols attacked Japan only once.",
@@ -5191,7 +5191,7 @@
     ],
     "a": 1,
     "quote": "The Mongols launched massive invasions in 1274 and 1281.",
-    "why": "Ikki marta: 1274 va 1281-yillarda."
+    "why": "They attacked twice, in 1274 and 1281."
    },
    {
     "q": "How does the author describe Japan’s isolation in the Edo period?",
@@ -5203,7 +5203,7 @@
     ],
     "a": 3,
     "quote": "it was a deliberate choice",
-    "why": "Muallif buni ongli tanlov, milliy strategiya deydi."
+    "why": "The author calls it a deliberate choice and a national strategy."
    },
    {
     "q": "Japan modernised quickly after it opened again.",
@@ -5214,7 +5214,7 @@
     ],
     "a": 0,
     "quote": "it modernized at a speed that shocked the world",
-    "why": "Bir necha o‘n yilda sanoat davlatiga aylangan."
+    "why": "Japan became an industrial country within a few decades."
    },
    {
     "q": "The student in the story later moved to Japan.",
@@ -5224,7 +5224,7 @@
      "NOT GIVEN"
     ],
     "a": 2,
-    "why": "Talabaning keyingi hayoti haqida aytilmagan."
+    "why": "The text says nothing about the student’s later life."
    }
   ]
  },
@@ -5513,7 +5513,7 @@
     ],
     "a": 0,
     "quote": "one year is twenty percent of your entire life",
-    "why": "Besh yoshli bola uchun bir yil umrining 20 foizi, ellik yoshda esa 2 foizi."
+    "why": "For a five-year-old, a year is 20 per cent of life. At fifty, it is only 2 per cent."
    },
    {
     "q": "Routine makes the brain record more details.",
@@ -5524,7 +5524,7 @@
     ],
     "a": 1,
     "quote": "When days repeat, the brain compresses them.",
-    "why": "Kunlar takrorlansa, miya ularni siqib, kam tafsilot yozadi."
+    "why": "When days repeat, the brain compresses them and records fewer details."
    },
    {
     "q": "According to the author, what can stretch our experience of time?",
@@ -5536,7 +5536,7 @@
     ],
     "a": 1,
     "quote": "Anything that increases attention and novelty expands time.",
-    "why": "Yangi muhit va yangi ko‘nikma vaqtni cho‘zadi."
+    "why": "New places and new skills stretch time."
    },
    {
     "q": "Difficult years can feel short when we look back at them.",
@@ -5547,7 +5547,7 @@
     ],
     "a": 0,
     "quote": "people often say the hardest years passed quickly",
-    "why": "Og‘ir yillar ortga qaraganda tez o‘tgandek tuyuladi."
+    "why": "Looking back, hard years seem to have passed quickly."
    },
    {
     "q": "Women notice this change earlier than men.",
@@ -5557,7 +5557,7 @@
      "NOT GIVEN"
     ],
     "a": 2,
-    "why": "Ayol va erkaklar solishtirilmagan."
+    "why": "The text does not compare women and men."
    }
   ]
  },
@@ -5834,7 +5834,7 @@
     ],
     "a": 2,
     "quote": "You were not born feeling like a loser. You learned it.",
-    "why": "Bu his tug‘ma emas, doimiy taqqoslashdan o‘rganiladi."
+    "why": "We are not born with this feeling. We learn it through constant comparison."
    },
    {
     "q": "Being lost and being inferior are the same thing, in the author’s opinion.",
@@ -5845,7 +5845,7 @@
     ],
     "a": 1,
     "quote": "There is a critical difference between being lost and being less.",
-    "why": "Muallif bu ikkisi orasida katta farq bor deydi."
+    "why": "The author sees a critical difference between the two."
    },
    {
     "q": "What really made the student feel like a loser?",
@@ -5857,7 +5857,7 @@
     ],
     "a": 3,
     "quote": "The exam never made him feel like a loser. The silence did.",
-    "why": "Imtihon emas, sukut va yolg‘izlik shunday his bergan."
+    "why": "It was silence and isolation, not the exam, that made him feel this way."
    },
    {
     "q": "Some of the student’s classmates had failed exams too.",
@@ -5868,7 +5868,7 @@
     ],
     "a": 0,
     "quote": "many of those classmates had failed other exams",
-    "why": "Ko‘p kursdoshlari ham boshqa imtihonlardan yiqilgan."
+    "why": "Many of his classmates had failed other exams."
    },
    {
     "q": "The student became a teacher after graduation.",
@@ -5879,7 +5879,7 @@
     ],
     "a": 2,
     "quote": "entering a field he genuinely enjoyed",
-    "why": "Yoqtirgan sohasiga kirgani aytilgan, qaysi soha ekani aytilmagan."
+    "why": "He entered a field he enjoyed, but the text does not say which one."
    }
   ]
  }

@@ -1,6 +1,6 @@
 import l from "./listening.mjs"; import r from "./reading.mjs"; import ws from "./writing_speaking.mjs";
-const uz=t=>t.replace(/([oOgG])'/g,"$1‘").replace(/'(?=[a-z])/g,"’");
-const fix=x=>x.explain?{...x,explain:Object.fromEntries(Object.entries(x.explain).map(([k,v])=>[k,uz(v)]))}:x;
+const typo=t=>t.replaceAll("'","’");
+const fix=x=>x.explain?{...x,explain:Object.fromEntries(Object.entries(x.explain).map(([k,v])=>[k,typo(v)]))}:x;
 export const items=[...l,...r,...ws].map(fix).map(({script,...x})=>script?{...x,audio:`/audio/${x.id}.mp3`,transcript:script.filter(s=>s[0]!=="pause"&&s[0]!=="N").map(s=>[{F:"Woman",F2:"Woman",M:"Man",M2:"Man"}[s[0]],s[1]])}:x);
 export const scripts=l.map(x=>({id:x.id,script:x.script}));
 export const mocks=[{id:"mock-1",exam:"IELTS Academic",title:"Full Mock 1",sections:[

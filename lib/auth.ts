@@ -8,7 +8,7 @@ export async function createSession(uid:number){const t=randomBytes(32).toString
 export async function destroySession(){const c=await cookies();const t=c.get(C)?.value;if(t)await q("delete from sessions where token_hash=$1",[h(t)]);c.delete(C)}
 export const getUser=cache(async():Promise<User|null>=>{const t=(await cookies()).get(C)?.value;if(!t)return null;
  return (await one<User>("select u.id,u.username,u.name,u.role,u.target,u.daily_goal from sessions s join users u on u.id=s.user_id where s.token_hash=$1 and s.expires_at>now()",[h(t)]))??null});
-export async function requireUser(){const u=await getUser();if(!u)redirect("/kirish");return u}
+export async function requireUser(){const u=await getUser();if(!u)redirect("/login");return u}
 export async function requireAdmin(){const u=await requireUser();if(u.role!=="admin")redirect("/dashboard");return u}
 export async function clientIp(){return (await headers()).get("x-forwarded-for")?.split(",")[0].trim()||"local"}
 /** true = ruxsat bor */
